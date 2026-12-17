@@ -10,8 +10,8 @@
 
 /* This file is included by all the other sources except rdargs.c. */
 
-#define PMW_VERSION "5.34-DEV"
-#define PMW_DATE    "06-January-2026"
+#define PMW_VERSION "5.35-DEV"
+#define PMW_DATE    "22-September-2026"
 #define COPYRIGHT   "Copyright (c) Philip Hazel 2026"
 
 /* Standard C headers */

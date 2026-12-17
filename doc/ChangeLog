@@ -4,6 +4,13 @@ Change Log for Philip's Music Writer (Linux/Unix version)
 See also git commit logs.
 
 
+Version 5.35 xx-xxxxxxxxx-2026
+------------------------------
+
+1. Applied PR #15, which fixed missing parentheses after an "if", which my gcc 
+had not diagnosed.
+
+
 Version 5.34 21-September-2026
 ------------------------------
 
