@@ -1,0 +1,42 @@
+nocheck
+justify left top
+
+[stave 1 treble 1]
+[slur] c'd'c'b [es] | 
+[slur] c'\u\d'c'b [es] | 
+[slur] c'\u/u5\ "\rm\u5"/a8 d'c'b [es] | 
+[slur] [\.\]c'\u\d'c'b [\\ es] | 
+[slur] [\.\]g'\u\a'g'f' [\\ es] | 
+
+[slur/b] g\d\ agf [es] | 
+[bowing below]
+[slur/b] g\d\ agf [es] | 
+[slur/b] g\d/d5\ "\rm\d5"/a agf [es] | 
+[slur/b] [\.\]g\d\ agf [\\ es] |
+[slur/b] [\.\]e\d\ fed [\\ es] |
+
+[bowing above]
+[slur]g'\d.\g'\.\[es] | 
+[slur/b] [\.\]e\u\ fed [\\ es] |
+[endstave]
+
+[newmovement]
+stavesize 1/0.8
+[stave 1 treble 1]
+[slur] c'd'c'b [es] | 
+[slur] c'\u\d'c'b [es] | 
+[slur] c'\u/u5\ "\rm\u5"/a8 d'c'b [es] | 
+[slur] [\.\]c'\u\d'c'b [\\ es] | 
+[slur] [\.\]g'\u\a'g'f' [\\ es] | 
+
+[slur/b] g\d\ agf [es] | 
+[bowing below]
+[slur/b] g\d\ agf [es] | 
+[slur/b] g\d/d5\ "\rm\d5"/a agf [es] | 
+[slur/b] [\.\]g\d\ agf [\\ es] |
+[slur/b] [\.\]e\d\ fed [\\ es] |
+
+[bowing above]
+[slur]g'\d.\g'\.\[es] | 
+[slur/b] [\.\]e\u\ fed [\\ es] |
+[endstave]

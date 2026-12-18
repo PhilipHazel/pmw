@@ -4,7 +4,7 @@
 
 /* Copyright Philip Hazel 2026 */
 /* This file created: June 2021 */
-/* This file last modified: April 2026 */
+/* This file last modified: December 2026 */
 
 #include "pmw.h"
 
@@ -2201,11 +2201,11 @@ if ((n_flags & nf_hidden) == 0)
   {
   slurstr *ss = bar_cont->slurs;
 
-  /* Remember data for slur(s) if first note after start. We don't want any
-  accidental on the note to influence the bounding pitch in this case. We must,
-  however, use the combined accent flags for computing the bounding pitches.
-  (Note: this code is for the true start only - restarts on a new line are
-  different, as the accidental then is wanted.) */
+  /* Remember data for slur(s) if this is the first note after the start. We
+  don't want any accidental on the note to influence the bounding pitch in this
+  case. We must, however, use the combined accent flags for computing the
+  bounding pitches. (Note: this code is for the true slur start only - restarts
+  on a new line are different, as the accidental then is wanted.) */
 
   if (out_slurstarted)   /* This flag saves unnecessary work */
     {
@@ -2213,6 +2213,9 @@ if ((n_flags & nf_hidden) == 0)
     uint32_t acflagsave = n_acflags;
     n_flags = n_chordflags;
     n_acflags = n_chordacflags;
+
+    /* Scan current slurs, taking action only when this is the very first note
+    and the start of the slur has not been moved horizontally. */
 
     for (slurstr *s = ss; s != NULL; s = s->next)
       {
@@ -2223,6 +2226,8 @@ if ((n_flags & nf_hidden) == 0)
         s->moff = out_moff;
         s->x = n_x;
 
+        /* Adjust x-position when needed. */
+
         if (!below &&                     /* Slur above */
             (flags & sflag_l) == 0 &&     /* Not a line (i.e. a slur) */
             (n_flags & nf_stem) != 0 &&   /* Note has a stem */
@@ -2231,7 +2236,50 @@ if ((n_flags & nf_hidden) == 0)
           s->x += 5*out_stavemagn;
 
         s->lastx = s->x;
+
+        /* The call to misc_ybound() below takes note of any accents that may
+        require the start of the slur to be moved vertically so as not to clash
+        with them. However, in the case of bowing marks, the convention is to
+        put them outside the slur, not inside. This is achieved by the fiddly
+        code that follows. Added December 2026. */
+
+        /* Save the bowing flag bits and then cancel them. */
+
+        uint32_t bowing_flags = n_acflags & (af_down|af_up);
+        n_acflags &= ~(af_down|af_up);
+
+        /* Now calculate the slur's vertical start position without taking any
+        bowing into account. Then restore the bowing flag bits. */
+
         s->y = misc_ybound(below, n_nexttie, FALSE, TRUE);
+        n_acflags |= bowing_flags;
+
+        /* If there is a bowing mark on the same side of the note as the slur,
+        arrange for it to be positioned by creating an accent movement or
+        adding to an existing such movement. */
+
+        if (bowing_flags != 0)
+          {
+          BOOL bowingabove = (bar_cont->flags & cf_bowingabove) != 0;
+          uint32_t adjust = (below == bowingabove)? 0 : below? -3000:3000;
+
+          if (adjust != 0)
+            {
+            int which = ((bowing_flags & af_down) != 0)? accent_down:accent_up;
+            b_accentmovestr *am = out_accentmove[which];
+            if (am == &no_accent_move)
+              {
+              am = mem_get_insert_item(sizeof(b_accentmovestr), b_accentmove,
+                (bstr *)n_chordfirst);
+              am->accent = which;
+              am->bflags = 0;
+              am->x = 0;
+              am->y = 0;
+              out_accentmove[which] = am;
+              }
+            am->y += adjust;
+            }
+          }
 
         /* If the note is beamed, and the slur is on the same side as the beam,
         we need to put in an additional bit of space for clearance. Also, if

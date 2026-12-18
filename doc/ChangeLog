@@ -7,8 +7,15 @@ See also git commit logs.
 Version 5.35 xx-xxxxxxxxx-2026
 ------------------------------
 
-1. Applied PR #15, which fixed missing parentheses after an "if", which my gcc 
+1. Applied PR #15, which fixed missing parentheses after an "if", which my gcc
 had not diagnosed.
+
+2. When the first note of a slur has a bowing mark on the same side as the
+slur, previous versions of PMW put the bowing mark inside the slur, which is
+not the normal convention. This has been changed so that the bowing mark is
+placed outside the slur. This is an incompatible change: input files that move
+the bowing mark and the end of the slur in order to get the positioning correct
+in previous versions will have to be adjusted to work correctly with 5.35.
 
 
 Version 5.34 21-September-2026

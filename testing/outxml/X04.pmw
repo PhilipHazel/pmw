@@ -1010,7 +1010,7 @@ R! | @39
 [time 2/4] (E B\nh\)_/1a/1b | @12
 [time 4/4] (E+ B+\nh\) | @13
 [time 3/4] R! | @14
-r "m\bi\p"/b9.6/c [slur/=a] b=\u\ c'= d'= $e'=; [es/=a] "m\bi\f"/b10/c 
+r "m\bi\p"/b9.6/c [slur/=a] b=\u/u3\ c'= d'= $e'=; [es/=a] "m\bi\f"/b10/c
   [slur/=A] b= c'= d'= e'= [es/=A] | @15
 "\bi\f"/b10/c [slur/=a] b= </a0/d22.4/rc0.125/w6 c'= d'= $e'=; [es/=a] 
   [slur/=A] b= c'= d'= e'=; [es/=A] [slur/=a] b= c'= d'= e'= [es/=a] </lc0.125
@@ -1026,7 +1026,7 @@ R! | @22
 [time 3/4] "\bi\ff"/b16.8/c $b`\sd\ "\bi\f"/b16.8/c b`\sd\ "m\bi\f"/b16.8/c
   b`\sd\ | @25
 [ssabove 64.4] [time 4/4] R! | @26
-"\bi\p"/b13.2/c "arco"/a18.4/s2 [slur/=A/a0/lu2.8/ru10.8] e=\d\ </a0/d27.6/rc0.125/w6.4
+"\bi\p"/b13.2/c "arco"/a18.4/s2 [slur/=A/a0/lu2.8/ru10.8] e=\d/u3\ </a0/d27.6/rc0.125/w6.4
   f= e= f=; e= f= g= $a=; [es/=A] [slur/=a] e= f= e= f=; e= f= g= a= [es/=a] 
   </lc0.125 | @27
 [time 3/4] "\bi\f"/b13.6/c [slur/=A/a0/lu12.8/ru14.8] $b= >/a0/d27.6/w6.4
@@ -1042,14 +1042,14 @@ r [slur/=a/b] e=\su d\ #c=\su\ a`= e`= [es/=a] r | @31
   f`= g`= a`= b`=\su\; [es/=a] [slur/=A] c= $d= $e= %e= [es/=A] | @33
 [ssabove 56.4] [time 2/4] [slur/=a] %f= $g= f= $e=; [es/=a] [slur/=A] %d=
   c= %b`=\sd\ a`=\sd\ [es/=A] | @34
-[time 3/4] "m\bi\p"/b18.8/c [slur/=a] a`=\sd u\ $b`=\sd\ c= $d=; [es/=a] 
+[time 3/4] "m\bi\p"/b18.8/c [slur/=a] a`=\sd u/u3\ $b`=\sd\ c= $d=; [es/=a] 
   [slur/=A] a`=\sd\ b`=\sd\ c= #c=; [es/=A] [slur/=a] #d= e= #f= g= [es/=a] 
   | @35
 [time 2/4] [slur/=A] #g= a= g= #f=; [es/=A] [slur/=a] %f= $e= d= c= [es/=a] 
   | @36
-[time 3/4] "m\bi\f"/b17.2/c [slur/=A] c=\d\ #c= #d= e=; [es/=A] [slur/=a] 
+[time 3/4] "m\bi\f"/b17.2/c [slur/=A] c=\d/u3\ #c= #d= e=; [es/=A] [slur/=a] 
   #f= g= a= $b=; [es/=a] [slur/=A] a= g= f= e= [es/=A] | @37
-"\bi\f"/b14/c [slur/=a] #d=\u\ </a0/d27.2/w6.4 e= #f= g=; [es/=a] [slur/=A/a0/lu8.8/ru12.8] 
+"\bi\f"/b14/c [slur/=a] #d=\u/u3\ </a0/d27.2/w6.4 e= #f= g=; [es/=a] [slur/=A/a0/lu8.8/ru12.8] 
   a= $b= c'= #c'=; [es/=A] [slur/=a/a0/lu15.2/ru19.6] d'= #d'= e'= %f'= [es/=a] 
   </u2/lc0.125 | @38
 "\bi\ff"/b10.8/c [slur/=A] #f'= g'= f'= g'=; [es/=A] [slur/=a] f'= g'= 
@@ -1069,7 +1069,7 @@ R! | @3
 [time 3/4] R! | @4
 [time 2/4] R! | @5
 [time 4/4] R! | @6
-[time 3/4] "arco"/a11.6/s2 "\bi\p"/b14.8/c [slur/=a] b`=\sd d\ c= b`=\sd\
+[time 3/4] "arco"/a11.6/s2 "\bi\p"/b14.8/c [slur/=a] b`=\sd d/u3\ c= b`=\sd\
   c=; b`=\sd\ c= d= $e=; b`=\sd\ c= b`=\sd\ c= [es/=a] | @7
 [time 2/4] </a0/d28.8/rc0.125/w6.4 [slur/=A] b`=\sd\ c= b`=\sd\ c=; b`=\sd\
   c= d= </rc0.125 $e= [es/=A] | @8
@@ -1077,15 +1077,15 @@ R! | @3
   $g= f= g=; f= g= f= g=; [es/=a] [slur/=A] f= g= f= $e=; d= e= d= c= [es/=A] 
   >/lc0.125 | @9
 [time 3/4] "\bi\pp"/b14.8/c b`=\sd\; r= r- r r | @10
-"\bi\p"/b13.6/c [slur/=a/a0/ld2.4/rd1.6] b`=\sd d\ c= d= $e=; b`=\sd\ c=
-  d= e=; b`=\sd\ c= b`=\sd\ c= [es/=a] | @11
+"\bi\p"/b13.6/c [slur/=a/a0/ld2.4/rd1.6] b`=\sd d/u3\ c= d= $e=; b`=\sd\
+  c= d= e=; b`=\sd\ c= b`=\sd\ c= [es/=a] | @11
 [time 2/4] </a0/d26/w6 [slur/=A] b`=\sd\ c= b`=\sd\ c=; b`=\sd\ c= d= $e=
   [es/=A] </lc0.125 | @12
 [time 4/4] "\bi\f"/b12.4/c [slur/=a/a0/lu6.8/ru6] f= >/a0/d26/w6 $g= f=
   g=; f= g= f= g=; [es/=a] [slur/=A] f= g= f= $e=; d= e= d= c= [es/=A] >/lc0.125
   | @13
 [time 3/4] "\bi\pp"/b14.8/c b`=\sd\; r= r- r "\bi\p"/b13.6/c [slur/=a] 
-  b`=\sd u\ c= b`=\sd\ c= [es/=a] | @14
+  b`=\sd u/u3\ c= b`=\sd\ c= [es/=a] | @14
 [slur/=A] b`=\sd\ c= d= $e=; [es/=A] "m\bi\p"/b13.6/c [slur/=a] b`=\sd\
   c= d= e=; [es/=a] "m\bi\f"/b14.4/c [slur/=A] b`=\sd\ c= d= e= [es/=A] 
   | @15
@@ -1119,14 +1119,14 @@ R! | @32
   f`= g`= a`= b`=\su\; [es/=a] [slur/=A] c= $d= $e= %e= [es/=A] | @33
 [time 2/4] [slur/=a] %f= $g= f= $e=; [es/=a] [slur/=A] %d= c= %b`=\sd\ 
   a`=\sd\ [es/=A] | @34
-[time 3/4] "m\bi\p"/b18/c [slur/=a] a`=\sd u\ $b`=\sd\ c= $d=; [es/=a] 
+[time 3/4] "m\bi\p"/b18/c [slur/=a] a`=\sd u/u3\ $b`=\sd\ c= $d=; [es/=a] 
   [slur/=A] a`=\sd\ b`=\sd\ c= #c=; [es/=A] [slur/=a] #d= e= #f= g= [es/=a] 
   | @35
 [time 2/4] [slur/=A] #g= a= g= #f=; [es/=A] [slur/=a] %f= $e= d= c= [es/=a] 
   | @36
-[time 3/4] "m\bi\f"/b16.8/c [slur/=A] c=\d\ #c= #d= e=; [es/=A] [slur/=a] 
+[time 3/4] "m\bi\f"/b16.8/c [slur/=A] c=\d/u3\ #c= #d= e=; [es/=A] [slur/=a] 
   #f= g= a= $b=; [es/=a] [slur/=A] a= g= f= e= [es/=A] | @37
-"\bi\f"/b14/c [slur/=a] #d=\u\ </a0/d27.6/w6.4 e= #f= g=; [es/=a] [slur/=A/a0/lu8.4/ru13.2] 
+"\bi\f"/b14/c [slur/=a] #d=\u/u3\ </a0/d27.6/w6.4 e= #f= g=; [es/=a] [slur/=A/a0/lu8.4/ru13.2] 
   a= $b= c'= #c'=; [es/=A] [slur/=a/a0/lu15.2/ru19.6] d'= #d'= e'= %f'= [es/=a] 
   </u2/lc0.125 | @38
 "\bi\ff"/b12/c [slur/=A] #f'= g'= f'= g'=; [es/=A] [slur/=a] f'= g'= f'=
@@ -1153,8 +1153,8 @@ R! | @32
   | @5
 [time 4/4] [slur/=A/a0/lu6.4/ru4.4] f= $g= f= g=; f= g= f= g=; [es/=A] 
   [slur/=a] f= g= f= $e=; d= e= d= c=\sd\ [es/=a] | @6
-[time 3/4] [slur/=A] b`=\d\ c=\su\ b`= c=\su\; b`=\sd\ c=\sd\ d= $e=; b`=
-  c=\su\ b`= c=\su\ [es/=A] | @7
+[time 3/4] [slur/=A] b`=\d/u3\ c=\su\ b`= c=\su\; b`=\sd\ c=\sd\ d= $e=; 
+  b`= c=\su\ b`= c=\su\ [es/=A] | @7
 [time 2/4] </a0/d30.4/w6.4 [slur/=a] b`= c=\su\ b`= c=\su\; b`=\sd\ c=\sd\
   d= $e= [es/=a] </lc0.125 | @8
 [time 4/4] "\bi\f"/b14/c [slur/=A/a0/lu4/ru4.4] f= >/a0/d27.6/w6 $g= f=
@@ -1162,8 +1162,8 @@ R! | @32
   >/lc0.125 | @9
 [time 3/4] "\bi\p"/b14/c [slur/=A] b`= c=\su\ b`= c=\su\; b`=\sd\ c=\sd\
   d= $e=; [es/=A] [slur/=a/b] b`= c=\su\ b`= c=\su\ [es/=a] | @10
-[slur/=A/a0/ld6/ru8] b`=\sd d\ c=\sd\ d= $e=; b`=\sd\ c=\sd\ d= e=; b`=
-  c=\su\ b`= c=\su\ [es/=A] | @11
+[slur/=A/a0/ld6/ru8] b`=\sd d/u3\ c=\sd\ d= $e=; b`=\sd\ c=\sd\ d= e=; 
+  b`= c=\su\ b`= c=\su\ [es/=A] | @11
 [time 2/4] </a0/d28/rc0.125/w6 [slur/=a] b`= c=\su\ b`= c=\su\; b`=\sd\
   c=\sd\ d= $e= [es/=a] </lc0.125 | @12
 [time 4/4] "\bi\f"/b14.8/c [slur/=A/a0/lu4.4/ru4.4] f= >/a0/d28/w6 $g= 
@@ -1207,11 +1207,11 @@ f`\sl0.4\ r f`\sl0.4\ | @32
   #d= e= #f= g= [es/=a] | @35
 [time 2/4] [slur/=A] #g= a= g= #f=; [es/=A] [slur/=a] %f= $e= d= c=\sd\
   [es/=a] | @36
-[time 3/4] "m\bi\f"/b19.2/c [slur/=A] c=\sd d\ #c=\sd\ #d= e=; [es/=A] 
+[time 3/4] "m\bi\f"/b19.2/c [slur/=A] c=\sd d/u3\ #c=\sd\ #d= e=; [es/=A] 
   [slur/=a] #f= g= a= $b=; [es/=a] [slur/=A] a= g= f= e= [es/=A] | @37
-"\bi\f"/b15.6/c [slur/=a] #d=\u\ </a0/d28.4/w6.4 e= #f= g=; [es/=a] [slur/=A/a0/lu6.8/ru10.8] 
-  a= $b= c'= #c'=; [es/=A] [slur/=a/a0/lu13.2/ru17.2] d'= #d'= e'= %f'= [es/=a] 
-  </u2.8/lc0.125 | @38
+"\bi\f"/b15.6/c [slur/=a] #d=\u/u3\ </a0/d28.4/w6.4 e= #f= g=; [es/=a] 
+  [slur/=A/a0/lu6.8/ru10.8] a= $b= c'= #c'=; [es/=A] [slur/=a/a0/lu13.2/ru17.2] 
+  d'= #d'= e'= %f'= [es/=a] </u2.8/lc0.125 | @38
 "\bi\ff"/b12.4/c [slur/=A] #f'= g'= f'= g'=; [es/=A] [slur/=a] f'= g'= 
   f'= g'=; [es/=a] [slur/=A] f'= g'= f'= g'= [es/=A] | @39
 [time 2/4] R! | @40
@@ -1266,9 +1266,9 @@ f` r f` | @32
 [time 3/4] "m\bi\f"/b16.4/c "arco"/a6.4/s2 [slur/=a/b] c=\d\ #c= #d=\su\
   e=\su\; [es/=a] [slur/=A] #f= g= a= $b=; [es/=A] [slur/=a] a= g= f= e=
   [es/=a] | @37
-"\bi\f"/b17.2/c [slur/=A] #d=\sd u\ </a0/d30/w6.4 e= #f= g=; [es/=A] [slur/=a/a0/lu4.4/ru8.8] 
-  a= $b= c'= #c'=; [es/=a] [slur/=A/a0/lu10.8/ru15.2] d'= #d'= e'= %f'= [es/=A] 
-  </u4.4/lc0.125 | @38
+"\bi\f"/b17.2/c [slur/=A] #d=\sd u/u3\ </a0/d30/w6.4 e= #f= g=; [es/=A] 
+  [slur/=a/a0/lu4.4/ru8.8] a= $b= c'= #c'=; [es/=a] [slur/=A/a0/lu10.8/ru15.2] 
+  d'= #d'= e'= %f'= [es/=A] </u4.4/lc0.125 | @38
 "\bi\ff"/b12.4/c [slur/=a] #f'= g'= f'= g'=; [es/=a] [slur/=A] f'= g'= 
   f'= g'=; [es/=A] [slur/=a] f'= g'= f'= g'= [es/=a] | @39
 [time 2/4] R! | @40
@@ -1320,8 +1320,8 @@ f r f | @32
 [time 3/4] R! | @35
 [time 2/4] R! | @36
 [time 3/4] R! | @37
-"\bi\f"/b19.2/c "arco"/a11.6/s2 [slur/=a] #d'=\sd u\ </a0/d30.8/w6.4 e'=
-  #f'= g'=; [es/=a] [slur/=A/a0/lu4.4/ru8.8] a'= $b'= c''= #c''=; [es/=A] 
+"\bi\f"/b19.2/c "arco"/a11.6/s2 [slur/=a] #d'=\sd u/u3\ </a0/d30.8/w6.4
+  e'= #f'= g'=; [es/=a] [slur/=A/a0/lu4.4/ru8.8] a'= $b'= c''= #c''=; [es/=A] 
   [slur/=a/a0/lu11.2/ru15.2] d''= #d''= e''= %f''= [es/=a] </u5.6/lc0.125
   | @38
 "\bi\ff"/b12.4/c [slur/=A] #f''= g''= f''= g''=; [es/=A] [slur/=a] f''=
