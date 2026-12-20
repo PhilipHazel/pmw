@@ -4,7 +4,7 @@
 
 /* Copyright Philip Hazel 2026 */
 /* This file created: August 2021 */
-/* This file last modified: January 2026 */
+/* This file last modified: December 2026 */
 
 #include "pmw.h"
 
@@ -50,6 +50,8 @@ static int32_t   repeat_bar_moff;
 static int       repeat_count;
 static uint32_t  repeat_endbar;
 static uint32_t  running_status;
+static uint32_t  set_key;
+static uint32_t  set_time;
 static uint8_t   stavetie[MAX_STAVE+1];
 static uint8_t   stavevolume[MAX_STAVE+1];
 
@@ -253,6 +255,92 @@ file_count++;
 }
 
 
+/*************************************************
+*              Write time signature              *
+*************************************************/
+
+/* Do nothing for multiplied time signatures. */
+
+static void
+writetime(uint32_t ts)
+{
+int num, den, clicks;
+
+if (ts >> 16 != 1) return;
+ts &= 0x0000ffffu;
+if (ts == time_common) ts = 0x0404u;
+  else if (ts == time_cut) ts = 0x0202u;
+num = ts >> 8;
+den = ts & 0xffu;
+
+writebyte(0);
+writebyte(0xff);
+writebyte(0x58);
+writebyte(0x04);
+writebyte(num);
+
+/* The denominator has to be specified as a power of 2. It should always be
+valid, but set a default to ensure a byte gets written. */
+
+switch(ts & den)
+  {
+  default:
+  case 0: writebyte(0); clicks = 96; break;
+  case 2: writebyte(1); clicks = 48; break;
+  case 4: writebyte(2); clicks = 24; break;
+  case 8: writebyte(3); clicks = 12; break;
+  case 16: writebyte(4); clicks = 6; break;
+  case 32: writebyte(8); clicks = 3; break;
+  }
+
+/* Now we have to output the number of clocks in a metronome click. We are
+using 24 clicks to a crotchet. Make an adjustment for compound time if the
+numerator is a multiple of 3, but not equal to 3. */
+
+if (num != 3 && num % 3 == 0) clicks *= 3;
+writebyte(clicks);
+
+/* Finally, the number of 32nd notes (demisemiquavers) in a crotchet. */
+
+writebyte(8);
+}
+
+
+/*************************************************
+*              Write key signature               *
+*************************************************/
+
+/* Do nothing for keys that cannot be translated into MIDI. */
+
+static void
+writekey(uint32_t key)
+{
+int accs = 0;
+int mami = 0;  /* Major */
+int sign = 1;  /* Sharps */
+uint8_t *kp;
+
+if (key >= key_X) return;
+
+if (key == key_N) key = key_C;
+if (key >= 21) mami = 1;  /* Minor */
+
+/* Count the number of sharps or flats */
+
+kp = keysigtable[key];
+if (*kp != ks_end && *kp != ks_bad && *kp >> 4 == ac_fl) sign = -1;
+while (*kp != ks_bad && *kp++ != ks_end) accs++;
+accs *= sign;
+
+writebyte(0);
+writebyte(0xff);
+writebyte(0x59);
+writebyte(2);
+writebyte((int8_t)accs);
+writebyte(mami);
+}
+
+
 
 /*************************************************
 *              Write one bar                     *
@@ -338,6 +426,16 @@ for (stave = 1; stave <= midi_movt->laststave; stave++)
       {
       case b_reset:
       moff = ((b_resetstr *)p)->moff;
+      break;
+
+      case b_key:
+      if (set_key != ((b_keystr *)p)->key)
+        writekey(set_key = ((b_keystr *)p)->key);
+      break;
+
+      case b_time:
+      if (set_time != ((b_timestr *)p)->time)
+        writetime(set_time = ((b_timestr *)p)->time);
       break;
 
       /* If a previous stave saw a repeat, hadrepeat is set to indicate
@@ -864,6 +962,8 @@ if (midi_movt->barcount < 1)
   error(ERR160, midi_movt->number, "MIDI");
   return;
   }
+set_key = midi_movt->key;            /* Starting key signature */
+set_time = midi_movt->time;          /* Starting time signature */
 midi_tempo = midi_movt->miditempo;   /* Default tempo */
 mpc = 60000000/midi_tempo;           /* Microseconds per crotchet */
 
@@ -1016,6 +1116,18 @@ for (midi_bar = 0; midi_bar < midi_startbar; midi_bar++)
       {
       b_midichangestr *change;
 
+      if (p->type == b_key)
+        {
+        set_key = ((b_keystr *)p)->key;
+        continue;
+        }
+
+      if (p->type == b_time)
+        {
+        set_time = ((b_timestr *)p)->time;
+        continue;
+        }
+
       if (p->type != b_midichange) continue;
 
       change = (b_midichangestr *)p;
@@ -1049,6 +1161,13 @@ for (midi_bar = 0; midi_bar < midi_startbar; midi_bar++)
       }   /* Loop through bar items on one stave */
     }     /* Loop through staves */
   }       /* Loop through bars */
+
+
+/* Key and time signatures. This information is for programs that process the
+MIDI; it is not used for actual playing. */
+
+writekey(set_key);
+writetime(set_time);
 
 /* Now write the bars */
 

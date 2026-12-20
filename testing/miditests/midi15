@@ -1,0 +1,14 @@
+time 6/8
+key G
+makekey X1 $4 $7 #8 #5
+
+[stave 1 treble 1]
+ggg | gab |
+[key B$ time C] gggg |
+[key Em time A] GG |
+[key F# time 5/8] ggg- | R! | a-aa |
+[time 2/4]
+gg | gg | [key E$ time 3/4] ggg |
+[key N] G. |
+[key X1] G. |
+[endstave]

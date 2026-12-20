@@ -1,0 +1,53 @@
+%%Pages: (atend)
+%%DocumentNeededResources: font Times-Roman Times-Italic 
+%%+ font Times-Bold Times-BoldItalic Symbol 
+%%+ font PMW-Music 
+%%Requirements: numcopies(1)
+%%EndComments
+
+%%BeginPaperSize: a4
+a4
+%%EndPaperSize
+
+%%BeginProlog
+%%Standard Header Omitted (testing)
+%%EndProlog
+
+%%BeginSetup
+%%IncludeResource: font Times-Roman
+/rm /rmX /Times-Roman inf
+%%IncludeResource: font Times-Italic
+/it /itX /Times-Italic inf
+%%IncludeResource: font Times-Bold
+/bf /bfX /Times-Bold inf
+%%IncludeResource: font Times-BoldItalic
+/bi /biX /Times-BoldItalic inf
+%%IncludeResource: font Symbol
+/sy /syX /Symbol inf
+%%IncludeResource: font PMW-Music
+/mf /mfX /PMW-Music inf
+%%EndSetup
+
+%%Page: 1 1
+%%BeginPageSetup
+/pagesave save def
+%%EndPageSetup
+mf 10 ss(!)64 760 s(%)77 774 s(%)82 768 s bf 11.8 ss(2)87 768 s(4)
+87 760.15 s
+%1/1
+mf 10 ss(5)100.9 762 s(5)138.28 762 s(@)175.661 760 s
+%2/1
+(5)189.678 762 s(5)227.058 762 s(@)264.439 760 s
+%3/1
+(A)264.439 760 s(')270.241 766 s(')274.741 772 s(')279.241 764 s
+bf 11.8 ss(3)285.345 768 s(4)285.345 760.15 s mf 10 ss(5)303.551 762 s(5)
+340.932 762 s(5)378.313 762 s(@)415.694 760 s
+%4/1
+(5)429.711 764 s(5)467.091 764 s(5)504.472 764 s(B)542.498 760 s
+(@)540.498 760 s
+(FFFFCCCCCCC)64 760 s (C)533.998 760 s
+
+pagesave restore showpage
+
+%%Trailer
+%%Pages: 1

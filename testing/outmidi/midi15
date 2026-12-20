@@ -1,0 +1,80 @@
+%%Pages: (atend)
+%%DocumentNeededResources: font Times-Roman Times-Italic 
+%%+ font Times-Bold Times-BoldItalic Symbol 
+%%+ font PMW-Music 
+%%Requirements: numcopies(1)
+%%EndComments
+
+%%BeginPaperSize: a4
+a4
+%%EndPaperSize
+
+%%BeginProlog
+%%Standard Header Omitted (testing)
+%%EndProlog
+
+%%BeginSetup
+%%IncludeResource: font Times-Roman
+/rm /rmX /Times-Roman inf
+%%IncludeResource: font Times-Italic
+/it /itX /Times-Italic inf
+%%IncludeResource: font Times-Bold
+/bf /bfX /Times-Bold inf
+%%IncludeResource: font Times-BoldItalic
+/bi /biX /Times-BoldItalic inf
+%%IncludeResource: font Symbol
+/sy /syX /Symbol inf
+%%IncludeResource: font PMW-Music
+/mf /mfX /PMW-Music inf
+%%EndSetup
+
+%%Page: 1 1
+%%BeginPageSetup
+/pagesave save def
+%%EndPageSetup
+mf 10 ss(!)64 760 s(%)77 774 s bf 11.8 ss(6)82 768 s(8)82 760.15 s
+%1/1
+mf 10 ss(5)95.9 762 s(5)112.073 762 s(5)128.246 762 s(@)144.419 760 s
+%2/1
+(5)150.483 762 s(5)166.656 764 s(5)182.829 766 s(@)199.002 760 s
+%3/1
+(A)199.002 760 s(')204.009 766 s(')208.509 772 s(^)213.022 764 s(5)
+225.787 762 s(5)241.961 762 s(5)258.134 762 s(5)274.307 762 s
+(@)290.48 760 s
+%4/1
+(A)290.48 760 s(%)295.487 774 s(_)300.5 764 s(3)313.222 762 s(3)
+335.46 762 s(@)357.698 760 s
+%5/1
+(A)357.698 760 s(%)362.705 774 s(%)367.705 768 s(%)372.705 776 s(%)
+377.705 770 s(%)382.705 764 s(%)387.705 772 s bf 11.8 ss(5)392.718 768 s(8)
+392.718 760.15 s mf 10 ss(5)404.093 762 s(5)420.267 762 s(7)436.44 762 s
+(@)448.974 760 s
+%6/1
+(+)461.135 768 s(@)479.297 760 s
+%7/1
+(7)485.361 764 s(5)497.743 764 s(5)513.916 764 s(@)530.09 760 s
+bf 11.8 ss(2)534.09 768 s(4)534.09 760.15 s mf 10 ss
+(FFFFCCCCCCCC)64 760 s
+(!)64 716 s(%)77 730 s(%)82 724 s(%)87 732 s(%)92 726 s(%)97 720 s(%)
+102 728 s bf 11.8 ss(2)107 724 s(4)107 716.15 s
+%8/1
+mf 10 ss(5)120.9 718 s(5)151.224 718 s(@)181.549 716 s
+%9/1
+(5)192.918 718 s(5)223.242 718 s(@)253.567 716 s
+%10/1
+(A)253.567 716 s(')259.104 722 s(')263.604 728 s(')268.104 720 s
+bf 11.8 ss(3)273.678 724 s(4)273.678 716.15 s mf 10 ss(5)288.746 718 s(5)
+319.071 718 s(5)349.395 718 s(@)379.72 716 s
+%11/1
+(A)379.72 716 s(\()385.257 722 s(\()389.507 728 s(\()393.757 720 s
+(A)379.72 716 s(3)408.132 718 s(?)416.532 720 s(@)458.169 716 s
+%12/1
+(A)458.169 716 s(')463.706 722 s(')468.206 728 s(%)472.706 730 s(%)
+477.706 724 s(3)491.923 718 s(?)500.323 720 s(B)542.495 716 s
+(@)540.495 716 s
+(FFFFCCCCCCC)64 716 s (C)533.995 716 s
+
+pagesave restore showpage
+
+%%Trailer
+%%Pages: 1

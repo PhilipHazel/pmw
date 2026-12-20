@@ -17,6 +17,11 @@ placed outside the slur. This is an incompatible change: input files that move
 the bowing mark and the end of the slur in order to get the positioning correct
 in previous versions will have to be adjusted to work correctly with 5.35.
 
+3. Include key and time signature information in MIDI output. This is used by 
+programs that turn MIDI into musical notation, something I didn't know about.
+This works only with conventional key signatures and the special key N, which 
+is treated as C major. Custom key signatures in PMW are ignored.
+
 
 Version 5.34 21-September-2026
 ------------------------------

@@ -12,7 +12,7 @@
 . the <bookinfo> element must also be updated for each new edition.
 . /////////////////////////////////////////////////////////////////////////////
 
-.set version "5.34"
+.set version "5.35"
 . Zero-width space
 .set B "&#x200B;"
 . Right-pointing hand
@@ -155,13 +155,13 @@
 <title>Philip's Music Writer (PMW)</title>
 <subtitle>A Music Typesetting Program</subtitle>
 <titleabbrev>PMW</titleabbrev>
-<date>21 September 2026</date>
+<date>20 December 2026</date>
 <author><firstname>Philip</firstname><surname>Hazel</surname></author>
 <authorinitials>PH</authorinitials>
 <address>Cambridge, England</address>
 <revhistory><revision>
-  <revnumber>5.34</revnumber>
-  <date>21 September 2026</date>
+  <revnumber>5.35</revnumber>
+  <date>20 December 2026</date>
   <authorinitials>PH</authorinitials>
 </revision></revhistory>
 <copyright><year>2026</year><holder>Philip Hazel</holder></copyright>
@@ -3620,6 +3620,16 @@ for example, if the overall volume is 64 and a stave has a relative volume of
 Notes that are suppressed by the use of &%[notes off]%& are by default also
 omitted from MIDI output. The header directive &%midifornotesoff%& can be used
 to change this behaviour.
+
+From release 5.35, PMW includes key and time signature information in MIDI
+output. This has no affect on the sound when the MIDI file is played, but is
+used by some programs that display MIDI data as conventional music. Only
+conventional key signatures are supported. Nothing is output for custom key
+signatures defined by the &%makekey%& directive. PMW's MIDI output is a single
+MIDI track, which is fine for the purpose for which it is intended
+(proof-hearing). However, a single track that contains notes from multiple PMW
+staves will look odd if converted to a musical score.
+
 
 
 

@@ -1,0 +1,10 @@
+key D
+time 2/4
+
+[stave 1 treble 1]
+gg | gg | [key E$ time 3/4] ggg |
+[endstave]
+
+[stave 2 bass 0]
+gg | gg | [key E$ time 3/4] ggg |
+[endstave]
